@@ -54,9 +54,9 @@ Compile the assembly entry, core C modules, and link them into a multiboot binar
 i686-elf-as boot/boot.s -o build/boot.o
 
 # Compile kernel sources
-i686-elf-gcc -c kernel/main.c -o build/main.o -std=gnu99 -ffreestanding -O2 -Wall
-i686-elf-gcc -c kernel/ipc.c -o build/ipc.o -std=gnu99 -ffreestanding -O2 -Wall
-i686-elf-gcc -c kernel/WASM_runtime.c -o build/WASM_runtime.o -std=gnu99 -ffreestanding -O2 -Wall
+* i686-elf-gcc -c kernel/main.c -o build/main.o -std=gnu99 -ffreestanding -O2 -Wall
+* i686-elf-gcc -c kernel/ipc.c -o build/ipc.o -std=gnu99 -ffreestanding -O2 -Wall
+* i686-elf-gcc -c kernel/WASM_runtime.c -o build/WASM_runtime.o -std=gnu99 -ffreestanding -O2 -Wall
 
 # Link binary
 i686-elf-gcc -T boot/linker.ld -o build/oek-kernel.bin -ffreestanding -O2 -nostdlib build/*.o -lgcc
