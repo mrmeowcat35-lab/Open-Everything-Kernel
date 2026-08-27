@@ -16,20 +16,20 @@ The **Open Everything Kernel (OEK)** is an experimental operating system archite
 
 ## 📂 System Architecture & File Structure
 
-/oek-root
-├── /boot
-│   ├── boot.s               # Multiboot assembly entry point
-│   └── linker.ld            # Kernel memory map & linker script
-├── /kernel
-│   ├── main.c               # Kernel entry point & hardware setup
-│   ├── ipc.c                # Inter-Process Communication & object supervisor
-│   ├── hypervisor.c         # Lightweight container & VM manager
-│   └── WASM_runtime.c       # Universal WebAssembly execution engine
-├── /sys
-│   └── /runtimes            # Shared system engines (PNG, PDF, Audio, ISO)
-├── /terminal
-│   └── shell.c              # Universal Object Terminal source
-└── README.md
+*/oek-root
+*├── /boot
+*│   ├── boot.s               # Multiboot assembly entry point
+*│   └── linker.ld            # Kernel memory map & linker script
+*├── /kernel
+*│   ├── main.c               # Kernel entry point & hardware setup
+*│   ├── ipc.c                # Inter-Process Communication & object supervisor
+*│   ├── hypervisor.c         # Lightweight container & VM manager
+*│   └── WASM_runtime.c       # Universal WebAssembly execution engine
+*├── /sys
+*│   └── /runtimes            # Shared system engines (PNG, PDF, Audio, ISO)
+*├── /terminal
+*│   └── shell.c              # Universal Object Terminal source
+*└── README.md
 
 ---
 
